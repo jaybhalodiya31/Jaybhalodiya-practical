@@ -1,0 +1,116 @@
+.review-main {
+    margin-bottom: 60px;
+}
+.review-main .review-inner {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1156px;
+    width: 100%;
+    margin: 0 auto;
+}
+.review-main .review-inner .review-content {
+    max-width: 467px;
+    width: 100%;
+    padding-left: 30px;
+}
+.review-main .review-inner .review-content .title {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 1.12;
+    color: #ffffff;
+    margin-bottom: 40px;
+}
+.review-main .review-inner .review-content .review-main {
+    align-items: center;
+    display: flex;
+    margin-bottom: 15px;
+}
+.review-main .review-inner .review-content .review-user {
+    max-width: 152px;
+    width: 100%;
+    object-fit: contain;
+    margin-right: 30px;
+}
+.review-main .review-inner .review-content .star-icon {
+    max-width: 140px;
+    width: 100%;
+    object-fit: contain;
+    margin-right: 12px;
+}
+.review-main .review-inner .review-content .review-count-main {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #ffffff;
+}
+.review-main .review-inner .review-content .review-count-main .review-text {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+.review-main .review-inner .trustpilot-main {
+    padding: 10px 20px 10px 15px;
+    background-color: #ffffff;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.review-main .review-inner .trustpilot-main .text {
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.12;
+    color: #373C35;
+}
+.review-main .review-inner .trustpilot-main .trustpilot-img {
+    max-width: 60px;
+    object-fit: contain;
+}
+.review-main .review-inner .review-image {
+    display: flex;
+    width: calc(100% - 556px);
+}
+
+@media(max-width: 1023px) {
+    .review-main .review-inner {
+        gap: 30px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .review-main .review-inner .review-content {
+        max-width: 100%;
+        padding-left: 0;
+    }
+    .review-main .review-inner .review-content .title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+    .review-main .review-inner .review-content .review-user {
+        max-width: 120px;
+        margin-right: 20px;
+    }
+    .review-main .review-inner .review-content .star-icon {
+        max-width: 100px;
+    }
+    .review-main .review-inner .review-content .review-count-main {
+        font-size: 14px;
+    }
+    .review-main .review-inner .trustpilot-main .text {
+        font-size: 14px;
+    }
+    .review-main .review-inner .review-image {
+        width: 100%;
+    }
+}
+@media(max-width: 749px) {
+    .review-main .review-inner {
+        grid-template-columns: 1fr;
+    }
+    .review-main .review-inner .review-content .review-main {
+        flex-wrap: wrap;
+        row-gap: 10px;
+    }
+}
